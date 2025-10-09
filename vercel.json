@@ -29,11 +29,11 @@
     }
   ],
   "env": {
-    "VITE_API_URL": "http://api.buildveritas.in/"
+    "VITE_API_URL": "https://api.buildveritas.in"
   },
   "build": {
     "env": {
-      "VITE_API_URL": "http://api.buildveritas.in/"
+      "VITE_API_URL": "https://api.buildveritas.in"
     }
   }
 }
