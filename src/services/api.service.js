@@ -3,19 +3,11 @@ import axios from 'axios';
 // API URL configuration
 const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
-// Function to clean and validate URL
+// Function to clean and validate URL (now simplified for new backend)
 function constructApiUrl(baseUrl) {
-    // Remove trailing slashes and /api
-    let cleanUrl = baseUrl.trim().replace(/\/+$/, '').replace(/\/api$/, '');
-    
-    // Replace buildveritas-backend with buildveritas in render.com URLs
-    cleanUrl = cleanUrl.replace('buildveritas-backend.onrender.com', 'buildveritas.onrender.com');
-    
-    // Construct final URL
-    const apiUrl = `${cleanUrl}/api`;
-    
-    
-    return apiUrl;
+    // Remove trailing slashes only
+    let cleanUrl = baseUrl.trim().replace(/\/+$/, '');
+    return cleanUrl;
 }
 
 // Construct the API URL
