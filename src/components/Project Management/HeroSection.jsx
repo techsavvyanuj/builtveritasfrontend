@@ -4,15 +4,25 @@ import { ArrowRight, Play, Sparkles } from "lucide-react";
 export const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background Image with Advanced Overlay */}
+      {/* Video Background */}
       <div className="absolute inset-0">
-        <img
-          src="/hero-construction.jpg"
-          alt="Modern construction site with digital project management overlay"
-          className="w-full h-full object-cover parallax-bg"
-        />
-        <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-black/60 to-blue-900/40"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+        <div className="w-full h-full bg-gradient-to-br from-gray-900 to-gray-800">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="auto"
+            className="w-full h-full object-cover opacity-40"
+          >
+            <source
+              src="https://res.cloudinary.com/dnzbzvfxn/video/upload/v1759336135/Project_Dashboard_Video_f6oume.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        {/* Video overlay for better text readability */}
+        <div className="absolute inset-0 bg-black/30 pointer-events-none"></div>
       </div>
 
       {/* Animated Background Elements */}

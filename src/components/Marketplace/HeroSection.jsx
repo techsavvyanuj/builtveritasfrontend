@@ -6,14 +6,25 @@ export const HeroSection = () => {
   const navigate = useNavigate();
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-slate-800">
-      {/* Background Image with Overlay */}
+      {/* Video Background */}
       <div className="absolute inset-0">
-        <img
-          src="/marketplace-hero.jpg"
-          alt="Professional construction team collaborating on project plans"
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-900/80 via-blue-900/70 to-slate-800/80"></div>
+        <div className="w-full h-full bg-gradient-to-br from-gray-900 to-gray-800">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="auto"
+            className="w-full h-full object-cover opacity-40"
+          >
+            <source
+              src="https://res.cloudinary.com/dnzbzvfxn/video/upload/v1759864150/Marketplace_Video_gpx3yn.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        {/* Video overlay for better text readability */}
+        <div className="absolute inset-0 bg-black/30 pointer-events-none"></div>
       </div>
 
       {/* Floating Background Elements */}

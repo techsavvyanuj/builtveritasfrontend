@@ -2,12 +2,26 @@ import { ArrowRight, BarChart3, Brain, Sparkles } from "lucide-react";
 
 export const HeroSection = () => {
   return (
-    <section className="relative py-20 lg:py-12 min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
-      {/* Animated Background Elements */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-purple-500/20 rounded-full blur-3xl animate-float"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl animate-float delay-300"></div>
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-pink-500/20 rounded-full blur-3xl animate-pulse-glow"></div>
+    <section className="relative pt-20 lg:pt-10 min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
+      {/* Video Background */}
+      <div className="absolute inset-0">
+        <div className="w-full h-full bg-gradient-to-br from-gray-900 to-gray-800">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="auto"
+            className="w-full h-full object-cover opacity-40"
+          >
+            <source
+              src="https://res.cloudinary.com/dnzbzvfxn/video/upload/v1760078277/Budget_Estimator_2_Video_ihkgip.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        {/* Video overlay for better text readability */}
+        <div className="absolute inset-0 bg-black/30 pointer-events-none"></div>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4">
@@ -73,11 +87,11 @@ export const HeroSection = () => {
           </div>
 
           {/* Right Image */}
-          <div className="relative animate-fade-in-right">
+          {/* <div className="relative animate-fade-in-right">
             <div className="relative">
-              {/* Main AI Interface Mockup */}
+              Main AI Interface Mockup
               <div className="relative bg-white/10 backdrop-blur-xl rounded-3xl p-6 border border-white/20 shadow-2xl">
-                {/* Header */}
+                Header
                 <div className="flex items-center justify-between mb-6">
                   <div className="flex items-center space-x-3">
                     <div className="w-8 h-8 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
@@ -94,7 +108,7 @@ export const HeroSection = () => {
                   </div>
                 </div>
 
-                {/* Chat Messages */}
+                Chat Messages
                 <div className="space-y-4 mb-6">
                   <div className="flex items-start space-x-3">
                     <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center flex-shrink-0">
@@ -151,7 +165,7 @@ export const HeroSection = () => {
                   </div>
                 </div>
 
-                {/* Input Area */}
+                Input Area
                 <div className="flex items-center space-x-3">
                   <input
                     type="text"
@@ -164,15 +178,15 @@ export const HeroSection = () => {
                 </div>
               </div>
 
-              {/* Background Glow */}
+              Background Glow
               <div className="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-pink-500/20 rounded-3xl blur-xl -z-10 animate-pulse-glow"></div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
 
       {/* Floating Cards */}
-      <div className="absolute bottom-20 right-130 animate-float hidden lg:block z-10">
+      {/* <div className="absolute bottom-20 right-130 animate-float hidden lg:block z-10">
         <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 text-white">
           <div className="flex items-center space-x-2">
             <BarChart3 className="w-4 h-4 text-blue-400" />
@@ -188,7 +202,7 @@ export const HeroSection = () => {
             <span className="text-sm font-medium">Live Data Processing</span>
           </div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 };
