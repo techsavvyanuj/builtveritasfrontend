@@ -4,7 +4,7 @@ import { Building2, Mail, Phone } from "lucide-react";
 
 const Footer = () => {
   const location = useLocation();
-  
+
   // Don't render footer on dashboard
   if (location.pathname === "/dashboard") {
     return null;
@@ -84,19 +84,26 @@ const Footer = () => {
                 <div className="w-8 h-8 bg-gray-100 rounded-lg flex items-center justify-center">
                   <Building2 className="h-4 w-4 text-gray-600" />
                 </div>
-                <span>123 Innovation Hub, NY 10001</span>
+                <span>Indore, Madhya Pradesh</span>
               </li>
               <li className="flex items-center space-x-3 text-sm">
                 <div className="w-8 h-8 bg-gray-100 rounded-lg flex items-center justify-center">
                   <Phone className="h-4 w-4 text-gray-600" />
                 </div>
-                <span>(555) 123-4567</span>
+                <span>+91 8809636197</span>
               </li>
               <li className="flex items-center space-x-3 text-sm">
                 <div className="w-8 h-8 bg-gray-100 rounded-lg flex items-center justify-center">
                   <Mail className="h-4 w-4 text-gray-600" />
                 </div>
-                <span>contact@buildveritas.com</span>
+                <span>
+                  <a
+                    href="mailto:buildveritas03@gmail.com"
+                    className="hover:text-gray-900 hover:underline"
+                  >
+                    buildveritas03@gmail.com
+                  </a>
+                </span>
               </li>
             </ul>
           </div>
@@ -108,32 +115,32 @@ const Footer = () => {
             </h3>
             <div className="grid grid-cols-2 gap-3">
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/profile.php?id=61581677297352&sk=about_contact_and_basic_info"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center space-x-2 transition-colors p-3 rounded-xl group"
+                className="flex items-center space-x-2 transition-colors px-1 py-3 rounded-xl group"
               >
                 <FaFacebook className="h-5 w-5 group-hover:text-gray-900" />
                 <span className="text-sm transition-colors group-hover:text-gray-900">
                   Facebook
                 </span>
               </a>
-              <a
+              {/* <a
                 href="https://twitter.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center space-x-2 transition-colors p-3 rounded-xl group"
+                className="flex items-center space-x-2 transition-colors px-1 py-3 rounded-xl group"
               >
                 <FaTwitter className="h-5 w-5 group-hover:text-gray-900" />
                 <span className="text-sm transition-colors group-hover:text-gray-900">
                   Twitter
                 </span>
-              </a>
+              </a> */}
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/build-veritas-6a4816389/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center space-x-2 transition-colors p-3 rounded-xl group"
+                className="flex items-center space-x-2 transition-colors px-1 py-3 rounded-xl group"
               >
                 <FaLinkedin className="h-5 w-5 group-hover:text-gray-900" />
                 <span className="text-sm transition-colors group-hover:text-gray-900">
@@ -141,10 +148,10 @@ const Footer = () => {
                 </span>
               </a>
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/buildveritas_03/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center space-x-2 transition-colors p-3 rounded-xl group"
+                className="flex items-center space-x-2 transition-colors px-1 py-3 rounded-xl group"
               >
                 <FaInstagram className="h-5 w-5 group-hover:text-gray-900" />
                 <span className="text-sm transition-colors group-hover:text-gray-900">

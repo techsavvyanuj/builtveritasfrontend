@@ -5,7 +5,27 @@ export const HeroSection = () => {
   const navigate = useNavigate();
   return (
     <section className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100">
-      <div className="absolute inset-0 bg-grid-pattern opacity-5"></div>
+      {/* <div className="absolute inset-0 bg-grid-pattern opacity-5"></div> */}
+      {/* Video Background */}
+      <div className="absolute inset-0">
+        <div className="w-full h-full bg-gradient-to-br from-gray-900 to-gray-800">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="auto"
+            className="w-full h-full object-cover opacity-40"
+          >
+            <source
+              src="https://res.cloudinary.com/dnzbzvfxn/video/upload/v1759864146/Analytics_Video_s5gtjh.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        {/* Video overlay for better text readability */}
+        <div className="absolute inset-0 bg-black/30 pointer-events-none"></div>
+      </div>
 
       <div className="container mx-auto px-6 relative z-10 py-20">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -16,12 +36,12 @@ export const HeroSection = () => {
                 AI-Powered Verification
               </div>
 
-              <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight animate-fade-in-up delay-100">
+              <h1 className="text-5xl lg:text-6xl font-bold text-white leading-tight animate-fade-in-up delay-100">
                 Trust, but Verify{" "}
                 <span className="gradient-text">With the Power of AI</span>
               </h1>
 
-              <p className="text-xl text-gray-600 leading-relaxed animate-fade-in-up delay-200">
+              <p className="text-xl text-gray-300 leading-relaxed animate-fade-in-up delay-200">
                 Go beyond spoken promises and subjective reports. Our
                 groundbreaking AI acts as your unbiased eyes on the site,
                 verifying progress against your plans, while our streamlined
@@ -48,20 +68,20 @@ export const HeroSection = () => {
             <div className="grid grid-cols-3 gap-6 pt-2 animate-fade-in-up delay-400">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-600">99.7%</div>
-                <div className="text-sm text-gray-600">AI Accuracy</div>
+                <div className="text-sm text-gray-300">AI Accuracy</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-600">85%</div>
-                <div className="text-sm text-gray-600">Cost Savings</div>
+                <div className="text-sm text-gray-300">Cost Savings</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-purple-600">24/7</div>
-                <div className="text-sm text-gray-600">Monitoring</div>
+                <div className="text-sm text-gray-300">Monitoring</div>
               </div>
             </div>
           </div>
 
-          <div className="relative animate-fade-in-up delay-500">
+          {/* <div className="relative animate-fade-in-up delay-500">
             <div className="relative bg-white rounded-2xl shadow-2xl p-8 transform rotate-3 hover:rotate-0 transition-transform duration-500">
               <div className="absolute -top-4 -right-4 bg-gradient-to-r from-green-400 to-blue-500 text-white px-4 py-2 rounded-full text-sm font-semibold animate-bounce">
                 AI Verified ✓
@@ -104,7 +124,7 @@ export const HeroSection = () => {
                 </span>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

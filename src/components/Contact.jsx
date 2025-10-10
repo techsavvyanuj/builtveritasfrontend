@@ -55,10 +55,10 @@ const Contact = () => {
       icon: MapPin,
       title: "Visit Our Office",
       details: [
-        { text: "BuildVeritas Technologies", type: "main" },
-        { text: "4th Block, Koramangala", type: "sub" },
-        { text: "Bangalore, Karnataka 560034", type: "sub" },
-        { text: "India", type: "sub" },
+        { text: "Orbosis Global Pvt. Ltd.", type: "main" },
+        { text: "Indore, Madhya Pradesh", type: "sub" },
+        { text: "Ranchi, Jharkhand", type: "sub" },
+        { text: "Pune, Maharashtra", type: "sub" },
       ],
       color: "blue",
       bgGradient: "from-blue-500/10 to-blue-600/5",
@@ -68,12 +68,12 @@ const Contact = () => {
       title: "Contact Numbers",
       details: [
         {
-          text: "Main: +91 80 4123 4567",
+          text: "Main: +91 8809636197",
           type: "main",
           link: "tel:+918041234567",
         },
         {
-          text: "Support: +91 80 4123 4568",
+          text: "Support: +91 8809636197 ",
           type: "sub",
           link: "tel:+918041234568",
         },
@@ -91,7 +91,7 @@ const Contact = () => {
       title: "Email Us",
       details: [
         {
-          text: "Info: info@buildveritas.com",
+          text: "Info: buildveritas03@gmail.com",
           type: "main",
           link: "mailto:info@buildveritas.com",
         },
@@ -190,7 +190,7 @@ const Contact = () => {
       {/* Main Contact Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Form */}
             <Motion.div
               className="bg-white rounded-3xl p-8 shadow-2xl"
@@ -373,14 +373,14 @@ const Contact = () => {
             <div className="space-y-8">
               {/* Map */}
               <Motion.div
-                className="relative h-[300px] rounded-3xl overflow-hidden shadow-2xl"
+                className="relative h-[295px] rounded-3xl overflow-hidden shadow-2xl"
                 initial={{ opacity: 0, x: 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
               >
                 <iframe
                   title="BuildVeritas Location"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5965530079037!2d77.64634067573588!3d12.93862518743881!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1453952145c7%3A0x6d74c04ea4c91bae!2sKoramangala%2C%20Bengaluru%2C%20Karnataka%20560034!5e0!3m2!1sen!2sin!4v1709667547943!5m2!1sen!2sin"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27806.403077226743!2d75.85089080096847!3d22.740989008723258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fda57dda38b7%3A0xf9fb2284c1ecc20!2sOrbosis%20Global%20Pvt.%20Ltd.!5e0!3m2!1sen!2sin!4v1760076429664!5m2!1sen!2sin"
                   className="w-full h-full border-0"
                   allowFullScreen=""
                   loading="lazy"
@@ -403,17 +403,21 @@ const Contact = () => {
                     <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-white/5 to-white/10 rounded-full -translate-y-16 translate-x-16 transform group-hover:translate-y-[-70%] group-hover:translate-x-[70%] transition-transform duration-500"></div>
                     <div className="absolute bottom-0 left-0 w-32 h-32 bg-gradient-to-tr from-black/5 to-black/10 rounded-full translate-y-16 -translate-x-16 transform group-hover:translate-y-[70%] group-hover:translate-x-[-70%] transition-transform duration-500"></div>
 
-                    {/* Icon */}
-                    <div
-                      className={`relative inline-flex items-center justify-center w-14 h-14 rounded-2xl mb-6 bg-${info.color}-100 group-hover:scale-110 transition-transform duration-300`}
-                    >
-                      <info.icon className={`w-7 h-7 text-${info.color}-600`} />
-                    </div>
+                    <div className="flex items-center gap-2">
+                      {/* Icon */}
+                      <div
+                        className={`relative inline-flex items-center justify-center w-12 h-12 rounded-2xl mb-6 bg-${info.color}-100 group-hover:scale-110 transition-transform duration-300`}
+                      >
+                        <info.icon
+                          className={`w-6 h-6 text-${info.color}-600`}
+                        />
+                      </div>
 
-                    {/* Title */}
-                    <h3 className="text-xl font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors duration-300">
-                      {info.title}
-                    </h3>
+                      {/* Title */}
+                      <h3 className="text-xl font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors duration-300">
+                        {info.title}
+                      </h3>
+                    </div>
 
                     {/* Details */}
                     <ul className="space-y-3 relative">
