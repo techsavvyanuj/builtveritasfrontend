@@ -1,13 +1,13 @@
 import axios from 'axios';
 
-// API URL configuration
-const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+// API URL configuration (prod should include /api; dev fallback also includes /api)
+const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
 
 // Function to clean and validate URL (now simplified for new backend)
 function constructApiUrl(baseUrl) {
-    // Remove trailing slashes only
-    let cleanUrl = baseUrl.trim().replace(/\/+$/, '');
-    return cleanUrl;
+    // Normalize: trim and avoid trailing slash
+    const clean = String(baseUrl).trim().replace(/\/+$/, '');
+    return clean;
 }
 
 // Construct the API URL
